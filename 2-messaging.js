@@ -20,6 +20,8 @@ const PEER2_WATCH = path.join(TMP_DIR, "peer2", "watch");
 if (fs.existsSync(TMP_DIR)) {
   fs.rmSync(TMP_DIR, { recursive: true, force: true });
 }
+if (!fs.existsSync(PEER1_WATCH)) fs.mkdirSync(PEER1_WATCH, { recursive: true });
+if (!fs.existsSync(PEER2_WATCH)) fs.mkdirSync(PEER2_WATCH, { recursive: true });
 const peer1 = new PearDrive({
   corestorePath: PEER1_CORESTORE,
   watchPath: PEER1_WATCH,

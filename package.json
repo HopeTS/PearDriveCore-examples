@@ -1,16 +1,24 @@
 {
-  "name": "view-data",
+  "name": "peardrivecore-examples",
   "version": "1.0.0",
-  "main": "index.js",
   "type": "module",
   "pear": {
-    "name": "view-data",
+    "name": "peardrivecore-examples",
     "type": "terminal"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start:node": "node index.js",
-    "start:pear": "pear run -d ."
+    "start-1": "node ./1-two-peer-network.js",
+    "start-1-pear": "pear run -d ./1-two-peer-network.js",
+    "start-2": "node ./2-messaging.js",
+    "start-2-pear": "pear run -d ./2-messaging.js",
+    "start-3": "node ./3-file-transfers.js",
+    "start-3-pear": "pear run -d ./3-file-transfers.js",
+    "start-4": "node ./4-saving-peardrive.js",
+    "start-4-pear": "pear run -d ./4-saving-peardrive.js",
+    "start-5": "node ./5-view-data.js",
+    "start-5-pear": "pear run -d ./5-view-data.js",
+    "start-6": "node ./6-event-listeners.js",
+    "start-6-pear": "pear run -d ./6-event-listeners.js"
   },
   "imports": {
     "fs": {
