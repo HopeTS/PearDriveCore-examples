@@ -69,10 +69,10 @@ peer1.on(EVENT.SAVE_DATA_UPDATE, (newSaveData) => {
 
 // Now there is no initial save event that fires when you add the listener, but
 // whenever anything happens that changes the save data, the listener will fire.
-// For example, if we change a setting, like activating relay mode, the save
+// For example, if we change a setting, like activating archive mode, the save
 // data will update and the listener will fire.
-console.log("Activating relay mode on Peer 1...");
-peer1.activateRelay();
+console.log("Activating archive mode on Peer 1...");
+peer1.activateArchive();
 
 // Wait a few seconds to ensure the save data has time to update
 await new Promise((resolve) => setTimeout(resolve, 2000));
@@ -80,12 +80,12 @@ await new Promise((resolve) => setTimeout(resolve, 2000));
 // Save the relavant initial save data for comparison later
 const ORIGINAL_PUBLIC_KEY = peer1.publicKey;
 const ORIGINAL_NETWORK_KEY = peer1.networkKey;
-const ORIGINAL_RELAY = peer1.relay;
+const ORIGINAL_ARCHIVE = peer1.archive;
 
 /*
  * Now we are going to close out peer1, and then reload it once with the static
  * save method, and once with the dynamic save method. As you will see, live
- * changes made to the peer after initialization (like activating relay) are
+ * changes made to the peer after initialization (like activating archive) are
  * not saved with the static method, but they are saved with the dynamic method.
  */
 
@@ -114,12 +114,12 @@ console.log(
   "^ (These two sets of keys match because this is the same peer instance \
 reloaded.)"
 );
-// As you can see here though, because we used the static save method, the relay
-// mode is not activated, even though we activated it before closing the peer.
-// This is because by default, relay is deactivated.
+// As you can see here though, because we used the static save method, the
+// archive mode is not activated, even though we activated it before closing the
+// peer. This is because by default, archive is deactivated.
 console.log("---");
-console.log("Original relay mode:", ORIGINAL_RELAY);
-console.log("Static save peer1 relay mode:", staticSavePeer1.relay);
+console.log("Original archive mode:", ORIGINAL_ARCHIVE);
+console.log("Static save peer1 archive mode:", staticSavePeer1.archive);
 
 // It's that simple! So now we close the peer.
 await staticSavePeer1.close();
