@@ -174,13 +174,13 @@ console.log("");
  */
 
 // Let's add listeners for download events on peer2
-peer2.on(EVENT.IN_PROGRESS_DOWNLOAD_STARTED, (data) => {
+peer2.on(EVENT.DOWNLOAD_STARTED, (data) => {
   console.log("[peer2] File download started:", data);
 });
-peer2.on(EVENT.IN_PROGRESS_DOWNLOAD_COMPLETED, (data) => {
+peer2.on(EVENT.DOWNLOAD_COMPLETED, (data) => {
   console.log("[peer2] File download completed:", data);
 });
-peer2.on(EVENT.IN_PROGRESS_DOWNLOAD_FAILED, (data) => {
+peer2.on(EVENT.DOWNLOAD_FAILED, (data) => {
   console.log("[peer2] File download failed:", data);
 });
 

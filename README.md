@@ -4,7 +4,7 @@
 
 [![AGPL v3 License](https://img.shields.io/badge/license-AGPL%20v3-blue.svg)](./LICENSE)
 
-> 🏗️ Up to date as of core 2.1.0
+> 🏗️ Up to date as of core 3.0.0
 
 PearDriveCore is compatible with node.js and Pear Runtime environments. You can look in the package.json of an example project to see how mapping the node.js and Bare shims, which is necessary for running in Pear Runtime.
 
